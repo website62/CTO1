@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Автосервіс ABS — СТО Буча, Ірпінь</title>
+<style>
+:root{--bg:#f4f4f4;--card:#fff;--ink:#111;--mute:#6a6a6a;--line:#dcdcdc;--acc:#111;--acc2:#4a4a4a;--onacc:#fff;--shadow:0 10px 30px rgba(0,0,0,.1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--card:#161616;--ink:#f2f2f2;--mute:#9a9a9a;--line:#2c2c2c;--acc:#f2f2f2;--acc2:#bdbdbd;--onacc:#0a0a0a;--shadow:0 10px 30px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--card:#161616;--ink:#f2f2f2;--mute:#9a9a9a;--line:#2c2c2c;--acc:#f2f2f2;--acc2:#bdbdbd;--onacc:#0a0a0a;--shadow:0 10px 30px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;transition:background .4s,color .4s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.card i,.row i,.tag,.btn,.ib{filter:grayscale(1)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:64px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.logo b{background:var(--acc);color:var(--onacc);padding:2px 9px;border-radius:8px}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mute)}
+nav a{transition:color .25s}nav a:hover{color:var(--acc)}
+.tools{display:flex;gap:8px;margin-left:auto}
+nav+.tools{margin-left:0}
+select,.ib{height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;padding:0 10px;cursor:pointer;transition:transform .25s,border-color .25s}
+.ib{width:40px;padding:0;font-size:18px}
+select:hover,.ib:hover{border-color:var(--acc);transform:translateY(-2px)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.btn:active{transform:scale(.97)}
+.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--onacc);border:0}
+.hero{padding:72px 0 48px;position:relative}
+.hero:before{content:"";position:absolute;right:-120px;top:-60px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 30%,transparent),transparent 70%);z-index:-1;animation:fl 9s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(-40px,40px) scale(1.1)}}
+.tag{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:14px;color:var(--mute)}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.08;margin:20px 0;max-width:780px;letter-spacing:-.02em}
+h1 span{color:var(--mute)}
+.lead{font-size:clamp(16px,2vw,20px);color:var(--mute);max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.st b{display:block;font-size:28px;color:var(--acc)}.st small{color:var(--mute)}
+section{padding:64px 0}
+h2{font-size:clamp(26px,4vw,40px);margin-bottom:8px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin-bottom:32px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--acc)}
+.card i{font-style:normal;font-size:30px;display:block;margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--mute);font-size:15px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-of-type{border:0}.row i{font-style:normal;font-size:22px}.row small{display:block;color:var(--mute)}
+footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;text-align:center}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:none;box-shadow:var(--shadow)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.rv{opacity:1;transform:none}}
+@media(max-width:860px){nav{display:none}.tools{margin-left:auto}.grid{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.fab{display:inline-flex}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:40px}.btn{flex:1;justify-content:center}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><b>ABS</b><span data-t="logo">Автосервіс</span></a>
+<nav><a href="#services" data-t="n1">Послуги</a><a href="#why" data-t="n2">Чому ми</a><a href="#how" data-t="n3">Як це працює</a><a href="#contacts" data-t="n4">Контакти</a></nav>
+<div class="tools">
+<select id="lang" aria-label="Language"><option value="uk">УКР</option><option value="ru">РУС</option><option value="en">ENG</option></select>
+<button class="ib" id="th" aria-label="Theme">🌙</button>
+</div></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<span class="tag rv">⭐ 4,9 · <span data-t="tag">86 відгуків у Google Maps</span></span>
+<h1 class="rv" style="--d:.1s"><span data-t="h1a">СТО в Бучі,</span> <span data-t="h1b" style="color:var(--ink)">де кажуть правду про ваше авто</span></h1>
+<p class="lead rv" style="--d:.2s" data-t="lead">Чесна діагностика та швидкий ремонт без нав’язування зайвого. Скажемо, що справді потрібно, а що може почекати.</p>
+<div class="cta rv" style="--d:.3s">
+<a class="btn p" href="tel:+380970873404">📞 <span data-t="call">Зателефонувати</span></a>
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/cvD8QpTpvn92Lpmh6?g_st=ic">📍 <span data-t="route">Прокласти маршрут</span></a>
+</div>
+<div class="stats">
+<div class="st rv"><b>4,9</b><small data-t="s1">рейтинг Google</small></div>
+<div class="st rv" style="--d:.08s"><b>86</b><small data-t="s2">відгуків</small></div>
+<div class="st rv" style="--d:.16s"><b data-t="s3v">Пн–Сб</b><small data-t="s3">працюємо</small></div>
+<div class="st rv" style="--d:.24s"><b>18:00</b><small data-t="s4">зачиняємось</small></div>
+</div>
+</div>
+
+<section id="services"><div class="wrap">
+<h2 class="rv" data-t="h2s">Наші послуги</h2><p class="sub rv" data-t="subs">Основні роботи для вашого авто в одному місці.</p>
+<div class="grid">
+<div class="card rv"><i>🔍</i><h3 data-t="a1">Діагностика</h3><p data-t="a1d">Комп’ютерна та ходова діагностика, щоб знайти причину, а не лікувати наслідки.</p></div>
+<div class="card rv" style="--d:.08s"><i>🛞</i><h3 data-t="a2">Ходова частина</h3><p data-t="a2d">Підвіска, рульове керування, сайлентблоки, амортизатори.</p></div>
+<div class="card rv" style="--d:.16s"><i>⚙️</i><h3 data-t="a3">Двигун і трансмісія</h3><p data-t="a3d">Ремонт і обслуговування двигуна, зчеплення, коробки передач.</p></div>
+<div class="card rv"><i>🛑</i><h3 data-t="a4">Гальма</h3><p data-t="a4d">Колодки, диски, рідина, перевірка гальмівної системи.</p></div>
+<div class="card rv" style="--d:.08s"><i>🛢️</i><h3 data-t="a5">Технічне обслуговування</h3><p data-t="a5d">Заміна оливи, фільтрів та витратних матеріалів за регламентом.</p></div>
+<div class="card rv" style="--d:.16s"><i>🔋</i><h3 data-t="a6">Електрика</h3><p data-t="a6d">Пошук і усунення електричних несправностей, акумулятор, генератор.</p></div>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<h2 class="rv" data-t="h2w">Чому обирають нас</h2><p class="sub rv" data-t="subw">За відгуками клієнтів у Google Maps.</p>
+<div class="grid">
+<div class="card rv"><i>🤝</i><h3 data-t="w1">Чесність</h3><p data-t="w1d">Відвідувачі відзначають, що ми відверто говоримо про проблеми та не нав’язуємо зайвий ремонт.</p></div>
+<div class="card rv" style="--d:.08s"><i>⚡</i><h3 data-t="w2">Швидкість</h3><p data-t="w2d">Клієнти кажуть, що діагностику та ремонт виконують оперативно.</p></div>
+<div class="card rv" style="--d:.16s"><i>🏆</i><h3 data-t="w3">Високий рейтинг</h3><p data-t="w3d">4,9 із 5 за 86 відгуками. Нам довіряють.</p></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2 class="rv" data-t="h2h">Як це працює</h2><p class="sub rv" data-t="subh">Три прості кроки.</p>
+<div class="grid">
+<div class="card rv"><div class="num">1</div><h3 data-t="p1">Зв’яжіться з нами</h3><p data-t="p1d">Зателефонуйте та опишіть проблему або запишіться на зручний час.</p></div>
+<div class="card rv" style="--d:.08s"><div class="num">2</div><h3 data-t="p2">Діагностика</h3><p data-t="p2d">Оглядаємо авто та чесно називаємо, що потрібно зробити.</p></div>
+<div class="card rv" style="--d:.16s"><div class="num">3</div><h3 data-t="p3">Ремонт</h3><p data-t="p3d">Погоджуємо роботи, ремонтуємо та повертаємо авто вчасно.</p></div>
+</div></div></section>
+
+<section id="contacts"><div class="wrap">
+<h2 class="rv" data-t="h2c">Контакти</h2><p class="sub rv" data-t="subc">Чекаємо вас у Бучі.</p>
+<div class="contact">
+<div class="card rv">
+<div class="row"><i>📍</i><div><small data-t="ca">Адреса</small><span data-t="addr">вул. Суворова, 1а, Бучанський гаражний кооператив №127–130, Буча, 08292</span></div></div>
+<div class="row"><i>📞</i><div><small data-t="cp">Телефон</small><a href="tel:+380970873404">+380 97 087 34 04</a></div></div>
+<div class="row"><i>🕒</i><div><small data-t="ch">Графік</small><span data-t="hrs">Пн–Сб, до 18:00</span></div></div>
+</div>
+<div class="card rv" style="--d:.1s;display:flex;flex-direction:column;justify-content:center;gap:14px">
+<h3 data-t="cta">Потрібен ремонт чи діагностика?</h3>
+<p data-t="ctad">Зателефонуйте, і ми підкажемо, з чого почати.</p>
+<a class="btn p" href="tel:+380970873404" style="justify-content:center">📞 <span data-t="call2">Зателефонувати</span></a>
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/cvD8QpTpvn92Lpmh6?g_st=ic" style="justify-content:center">📍 <span data-t="route2">Прокласти маршрут</span></a>
+</div></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Автосервіс ABS · <span data-t="foot">СТО Буча, Ірпінь</span><p data-t="proto" style="margin-top:10px;font-size:13px;opacity:.8">Це прототип сайту. Дані та тексти попередні й можуть бути змінені.</p></div></footer>
+<a class="btn p fab" href="tel:+380970873404" id="fab">📞 <span data-t="call3">Зателефонувати</span></a>
+
+<script>
+var D={
+uk:{logo:"Автосервіс",n1:"Послуги",n2:"Чому ми",n3:"Як це працює",n4:"Контакти",tag:"86 відгуків у Google Maps",h1a:"СТО в Бучі,",h1b:"де кажуть правду про ваше авто",lead:"Чесна діагностика та швидкий ремонт без нав’язування зайвого. Скажемо, що справді потрібно, а що може почекати.",call:"Зателефонувати",call2:"Зателефонувати",call3:"Зателефонувати",route:"Прокласти маршрут",route2:"Прокласти маршрут",s1:"рейтинг Google",s2:"відгуків",s3v:"Пн–Сб",s3:"працюємо",s4:"зачиняємось",h2s:"Наші послуги",subs:"Основні роботи для вашого авто в одному місці.",a1:"Діагностика",a1d:"Комп’ютерна та ходова діагностика, щоб знайти причину, а не лікувати наслідки.",a2:"Ходова частина",a2d:"Підвіска, рульове керування, сайлентблоки, амортизатори.",a3:"Двигун і трансмісія",a3d:"Ремонт і обслуговування двигуна, зчеплення, коробки передач.",a4:"Гальма",a4d:"Колодки, диски, рідина, перевірка гальмівної системи.",a5:"Технічне обслуговування",a5d:"Заміна оливи, фільтрів та витратних матеріалів за регламентом.",a6:"Електрика",a6d:"Пошук і усунення електричних несправностей, акумулятор, генератор.",h2w:"Чому обирають нас",subw:"За відгуками клієнтів у Google Maps.",w1:"Чесність",w1d:"Відвідувачі відзначають, що ми відверто говоримо про проблеми та не нав’язуємо зайвий ремонт.",w2:"Швидкість",w2d:"Клієнти кажуть, що діагностику та ремонт виконують оперативно.",w3:"Високий рейтинг",w3d:"4,9 із 5 за 86 відгуками. Нам довіряють.",h2h:"Як це працює",subh:"Три прості кроки.",p1:"Зв’яжіться з нами",p1d:"Зателефонуйте та опишіть проблему або запишіться на зручний час.",p2:"Діагностика",p2d:"Оглядаємо авто та чесно називаємо, що потрібно зробити.",p3:"Ремонт",p3d:"Погоджуємо роботи, ремонтуємо та повертаємо авто вчасно.",h2c:"Контакти",subc:"Чекаємо вас у Бучі.",ca:"Адреса",addr:"вул. Суворова, 1а, Бучанський гаражний кооператив №127–130, Буча, 08292",cp:"Телефон",ch:"Графік",hrs:"Пн–Сб, до 18:00",cta:"Потрібен ремонт чи діагностика?",ctad:"Зателефонуйте, і ми підкажемо, з чого почати.",foot:"СТО Буча, Ірпінь",proto:"Це прототип сайту. Дані та тексти попередні й можуть бути змінені."},
+ru:{logo:"Автосервис",n1:"Услуги",n2:"Почему мы",n3:"Как это работает",n4:"Контакты",tag:"86 отзывов в Google Maps",h1a:"СТО в Буче,",h1b:"где говорят правду о вашем авто",lead:"Честная диагностика и быстрый ремонт без навязывания лишнего. Скажем, что действительно нужно, а что может подождать.",call:"Позвонить",call2:"Позвонить",call3:"Позвонить",route:"Построить маршрут",route2:"Построить маршрут",s1:"рейтинг Google",s2:"отзывов",s3v:"Пн–Сб",s3:"работаем",s4:"закрываемся",h2s:"Наши услуги",subs:"Основные работы для вашего авто в одном месте.",a1:"Диагностика",a1d:"Компьютерная и ходовая диагностика, чтобы найти причину, а не лечить следствия.",a2:"Ходовая часть",a2d:"Подвеска, рулевое управление, сайлентблоки, амортизаторы.",a3:"Двигатель и трансміссия",a3d:"Ремонт и обслуживание двигателя, сцепления, коробки передач.",a4:"Тормоза",a4d:"Колодки, диски, жидкость, проверка тормозной системы.",a5:"Техобслуживание",a5d:"Замена масла, фильтров и расходников по регламенту.",a6:"Электрика",a6d:"Поиск и устранение электрических неисправностей, аккумулятор, генератор.",h2w:"Почему выбирают нас",subw:"По отзывам клиентов в Google Maps.",w1:"Честность",w1d:"Посетители отмечают, что мы открыто говорим о проблемах и не навязываем лишний ремонт.",w2:"Скорость",w2d:"Клиенты говорят, что диагностику и ремонт выполняют оперативно.",w3:"Высокий рейтинг",w3d:"4,9 из 5 по 86 отзывам. Нам доверяют.",h2h:"Как это работает",subh:"Три простых шага.",p1:"Свяжитесь с нами",p1d:"Позвоните и опишите проблему или запишитесь на удобное время.",p2:"Диагностика",p2d:"Осматриваем авто и честно говорим, что нужно сделать.",p3:"Ремонт",p3d:"Согласуем работы, ремонтируем и возвращаем авто вовремя.",h2c:"Контакты",subc:"Ждём вас в Буче.",ca:"Адрес",addr:"ул. Суворова, 1а, Бучанский гаражный кооператив №127–130, Буча, 08292",cp:"Телефон",ch:"График",hrs:"Пн–Сб, до 18:00",cta:"Нужен ремонт или диагностика?",ctad:"Позвоните, и мы подскажем, с чего начать.",foot:"СТО Буча, Ирпень",proto:"Это прототип сайта. Данные и тексты предварительные и могут быть изменены."},
+en:{logo:"Auto Service",n1:"Services",n2:"Why us",n3:"How it works",n4:"Contacts",tag:"86 reviews on Google Maps",h1a:"Car service in Bucha",h1b:"that tells you the truth about your car",lead:"Honest diagnostics and fast repairs with no pushy upselling. We tell you what is really needed and what can wait.",call:"Call us",call2:"Call us",call3:"Call us",route:"Get directions",route2:"Get directions",s1:"Google rating",s2:"reviews",s3v:"Mon–Sat",s3:"open",s4:"closes at",h2s:"Our services",subs:"All the main work for your car in one place.",a1:"Diagnostics",a1d:"Computer and suspension diagnostics to find the cause, not just treat symptoms.",a2:"Suspension",a2d:"Suspension, steering, bushings, shock absorbers.",a3:"Engine & transmission",a3d:"Engine, clutch and gearbox repair and maintenance.",a4:"Brakes",a4d:"Pads, discs, fluid, brake system check.",a5:"Maintenance",a5d:"Oil, filters and consumables replaced on schedule.",a6:"Electrical",a6d:"Electrical fault finding and repair, battery, alternator.",h2w:"Why choose us",subw:"Based on customer reviews on Google Maps.",w1:"Honesty",w1d:"Visitors note that we speak openly about problems and do not push unnecessary repairs.",w2:"Speed",w2d:"Customers say diagnostics and repairs are done promptly.",w3:"Top rating",w3d:"4.9 out of 5 from 86 reviews. People trust us.",h2h:"How it works",subh:"Three simple steps.",p1:"Contact us",p1d:"Call and describe the problem, or book a convenient time.",p2:"Diagnostics",p2d:"We inspect the car and honestly tell you what needs to be done.",p3:"Repair",p3d:"We agree on the work, repair, and return your car on time.",h2c:"Contacts",subc:"We are waiting for you in Bucha.",ca:"Address",addr:"1a Suvorova St., Bucha garage cooperative №127–130, Bucha, 08292",cp:"Phone",ch:"Hours",hrs:"Mon–Sat, until 6 PM",cta:"Need a repair or diagnostics?",ctad:"Give us a call and we will help you decide where to start.",foot:"Car service, Bucha, Irpin",proto:"This is a website prototype. Data and texts are preliminary and may change."}};
+var $=function(s){return document.querySelector(s)},root=document.documentElement;
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function setLang(l){if(!D[l])l="uk";root.lang=l;$("#lang").value=l;
+document.querySelectorAll("[data-t]").forEach(function(e){var v=D[l][e.dataset.t];if(v)e.textContent=v});
+document.title={uk:"Автосервіс ABS — СТО Буча, Ірпінь",ru:"Автосервис ABS — СТО Буча, Ирпень",en:"ABS Auto Service — Bucha, Irpin"}[l];ls("lang",l)}
+function dark(){var t=root.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme:dark)").matches}
+function setTheme(t){root.dataset.theme=t;$("#th").textContent=t==="dark"?"☀️":"🌙";ls("theme",t)}
+$("#lang").onchange=function(e){setLang(e.target.value)};
+$("#th").onclick=function(){setTheme(dark()?"light":"dark")};
+setLang(ls("lang")||"uk");
+var st=ls("theme");if(st)setTheme(st);else $("#th").textContent=dark()?"☀️":"🌙";
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
+```[cite: 1]
